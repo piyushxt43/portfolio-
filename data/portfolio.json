@@ -1,0 +1,148 @@
+{
+  "personal": {
+    "name": "Piyush Singh",
+    "title": "Full Stack Developer",
+    "greeting": "Hello, I'm",
+    "tagline": "I build scalable, innovative digital products that make a difference.",
+    "specializations": ["Full Stack Development", "Web Applications", "Mobile Apps", "Startup Scaling"],
+    "email": "piyush.singh@example.com",
+    "github": "https://github.com/piyushxt43",
+    "linkedin": "https://www.linkedin.com/in/piyush-singh-023507359?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "twitter": "https://x.com/Piyush_Sxt",
+    "instagram": "https://www.instagram.com/piyush.glitch?igsh=N2pxeG1hYzVpNTgz",
+    "location": "Available for Remote Work",
+    "availability": "Open to new opportunities",
+    "copyright": "© 2025 Piyush Singh. All rights reserved."
+  },
+  "navigation": [
+    { "name": "About", "href": "#about" },
+    { "name": "Skills", "href": "#skills" },
+    { "name": "Experience", "href": "#experience" },
+    { "name": "Projects", "href": "#projects" },
+    { "name": "Contact", "href": "#contact" }
+  ],
+  "about": {
+    "sectionTitle": "About Me",
+    "heading": "Building products that scale",
+    "paragraphs": [
+      "I'm a 22-year-old Full Stack Developer and the Founder of Draftly, where I've scaled the platform from 0 to 33K users.",
+      "I specialize in building end-to-end solutions that combine beautiful user experiences with robust backend systems.",
+      "My passion lies in creating products that solve real problems and scale efficiently. I've grown my social media presence to 800K+ viewers, showcasing my work and connecting with the developer community."
+    ],
+    "highlights": ["scalable solutions", "full stack development", "product building"],
+    "stats": [
+      { "value": "22", "label": "Years Old" },
+      { "value": "33K+", "label": "Users Scaled" },
+      { "value": "800K+", "label": "Social Viewers" },
+      { "value": "100%", "label": "Dedicated" }
+    ]
+  },
+  "skills": {
+    "sectionTitle": "Skills",
+    "heading": "Technologies I Work With",
+    "categories": [
+      {
+        "title": "Frontend",
+        "skills": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "UI/UX Design"
+        ]
+      },
+      {
+        "title": "Backend",
+        "skills": ["Node.js", "Python", "REST APIs", "GraphQL", "Serverless"]
+      },
+      {
+        "title": "Full Stack",
+        "skills": ["Full Stack Development", "System Architecture", "Database Design", "Cloud Services", "DevOps"]
+      },
+      {
+        "title": "Tools & Others",
+        "skills": ["Git", "Docker", "AWS", "MongoDB", "PostgreSQL"]
+      }
+    ]
+  },
+  "experience": {
+    "sectionTitle": "Experience",
+    "heading": "My Professional Journey",
+    "items": [
+      {
+        "type": "work",
+        "title": "Founder & Full Stack Developer",
+        "company": "Draftly",
+        "period": "Present",
+        "description": [
+          "Founded and built Draftly from the ground up, scaling from 0 to 33K active users",
+          "Architected and developed full-stack solutions using modern web technologies",
+          "Led product development, user experience design, and technical strategy",
+          "Grew social media presence to 800K+ viewers across platforms"
+        ]
+      },
+      {
+        "type": "work",
+        "title": "Full Stack Developer",
+        "company": "Freelance & Projects",
+        "period": "2022 - Present",
+        "description": [
+          "Built scalable web applications and mobile apps for various clients",
+          "Specialized in full-stack development with focus on performance and user experience",
+          "Delivered projects from concept to deployment"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "heading": "Featured Work",
+    "items": [
+      {
+        "title": "Draftly",
+        "description": "A scalable platform built from scratch, growing from 0 to 33K users. Full-stack application with modern architecture and seamless user experience.",
+        "tags": ["Full Stack", "Next.js", "Scalable", "Startup"],
+        "featured": true,
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "title": "Social Media Growth",
+        "description": "Built and scaled personal brand to 800K+ viewers across social platforms, showcasing development work and tech insights.",
+        "tags": ["Content", "Growth", "Community", "Tech"],
+        "featured": true,
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "title": "Web Applications",
+        "description": "Various full-stack web applications built with modern technologies, focusing on performance and user experience.",
+        "tags": ["React", "Node.js", "Full Stack", "Web"],
+        "featured": true,
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "title": "Mobile Applications",
+        "description": "Cross-platform mobile applications with responsive design and smooth user interactions.",
+        "tags": ["React Native", "Mobile", "Cross-Platform"],
+        "featured": false,
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "title": "API & Backend Services",
+        "description": "Robust backend services and RESTful APIs designed for scalability and performance.",
+        "tags": ["Backend", "API", "Node.js", "Database"],
+        "featured": false,
+        "github": "#",
+        "demo": "#"
+      }
+    ]
+  },
+  "contact": {
+    "sectionTitle": "Contact",
+    "heading": "Let's Work Together",
+    "description": "I'm currently open to freelance and contract-based work. If you have a project in mind, let's talk!"
+  }
+}
